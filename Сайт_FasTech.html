@@ -1,0 +1,311 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FasTech СВП</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#fafafa;
+    color:#222;
+    line-height:1.6;
+}
+
+.container{
+    width:min(1200px,90%);
+    margin:auto;
+}
+
+.hero{
+    min-height:100vh;
+    background:
+    linear-gradient(135deg,#111 0%,#1d1d1d 45%,#e30613 45%,#ff2a2a 100%);
+    color:white;
+    display:flex;
+    align-items:center;
+}
+
+.hero-content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+    font-size:72px;
+    font-weight:800;
+    line-height:1;
+    color:white;
+}
+
+<div class="logo">
+    FasTech
+</div>
+}
+
+.logo span{
+    color:#ff3030;
+}
+
+.subtitle{
+    margin-top:20px;
+    font-size:22px;
+    opacity:.9;
+}
+
+.hero-card{
+    background:white;
+    color:#111;
+    padding:40px;
+    border-radius:24px;
+    box-shadow:0 20px 60px rgba(0,0,0,.2);
+}
+
+.hero-card h3{
+    color:#e30613;
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.hero-card p{
+    color:#666;
+}
+
+.sizes{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:12px;
+    margin-top:25px;
+}
+
+.size{
+    padding:15px;
+    border-radius:14px;
+    text-align:center;
+    background:#f5f5f5;
+    font-weight:700;
+}
+
+section{
+    padding:100px 0;
+}
+
+h2{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:50px;
+}
+
+.feature{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+}
+
+.feature-number{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#e30613;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.specs{
+    background:#111;
+    color:white;
+}
+
+.spec-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:40px;
+    margin-top:40px;
+}
+
+.spec-box{
+    background:#1f1f1f;
+    padding:30px;
+    border-radius:20px;
+}
+
+.cta{
+    text-align:center;
+    background:linear-gradient(135deg,#e30613,#ff4747);
+    color:white;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    background:white;
+    color:#e30613;
+    padding:16px 40px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:700;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#777;
+}
+
+@media(max-width:900px){
+
+.hero-content,
+.spec-grid,
+.features{
+    grid-template-columns:1fr;
+}
+
+.logo{
+    font-size:48px;
+}
+
+.sizes{
+    grid-template-columns:repeat(2,1fr);
+}
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<div class="container">
+<div class="hero-content">
+
+<div class="logo">
+FasTech
+</div>
+
+<p class="subtitle">
+Система выравнивания плитки нового поколения
+для профессиональной и бытовой укладки.
+</p>
+</div>
+
+<div class="hero-card">
+<h3>СВП</h3>
+
+<p>
+Tile Leveling System для получения идеально
+ровной поверхности без перепадов.
+</p>
+
+<div class="sizes">
+<div class="size">0.5 мм</div>
+<div class="size">0.7 мм</div>
+<div class="size">1.0 мм</div>
+<div class="size">1.4 мм</div>
+<div class="size">1.6 мм</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+
+<h2>Почему FasTech?</h2>
+
+<div class="features">
+
+<div class="feature">
+<div class="feature-number">01</div>
+<h3>Точная фиксация</h3>
+<p>Удерживает плитку в одной плоскости до полного схватывания клея.</p>
+</div>
+
+<div class="feature">
+<div class="feature-number">02</div>
+<h3>Экономия времени</h3>
+<p>Сокращает время укладки и уменьшает количество исправлений.</p>
+</div>
+
+<div class="feature">
+<div class="feature-number">03</div>
+<h3>Профессиональный результат</h3>
+<p>Минимизирует риск появления перепадов между плитками.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="specs">
+<div class="container">
+
+<h2>Характеристики</h2>
+
+<div class="spec-grid">
+
+<div class="spec-box">
+<h3>Тип изделия</h3>
+<p>Система выравнивания плитки (СВП)</p>
+</div>
+
+<div class="spec-box">
+<h3>Количество</h3>
+<p>500 штук в упаковке</p>
+</div>
+
+<div class="spec-box">
+<h3>Размеры шва</h3>
+<p>0.5 / 0.7 / 1.0 / 1.4 / 1.6 мм</p>
+</div>
+
+<div class="spec-box">
+<h3>Назначение</h3>
+<p>Керамическая плитка, керамогранит, настенные и напольные покрытия.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="cta">
+<div class="container">
+<h2>FasTech Tile Leveling System</h2>
+<p>Надежное решение для ровной и качественной укладки плитки.</p>
+
+<a href="#" class="btn">Оставить заявку</a>
+</div>
+</section>
+
+<footer>
+© FasTech. Tile Leveling System
+</footer>
+
+</body>
+</html>
